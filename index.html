@@ -1,11 +1,162 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My First GitHub Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nishant Darji | Flutter Developer</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#1e293b;
+padding:20px;
+text-align:center;
+}
+
+nav a{
+margin:15px;
+color:#38bdf8;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:80px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.section{
+padding:60px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#1e293b;
+}
+
+button{
+background:#38bdf8;
+border:none;
+padding:12px 20px;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+}
+
+</style>
 </head>
 
 <body>
-<h1>Hello World!</h1>
-<p>This is my first website using GitHub Pages.</p>
+
+<header>
+<h2>Nishant Darji</h2>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Hello, I'm <span>Nishant Darji</span></h1>
+<p>Mobile Application Developer (Flutter) with 5+ years experience</p>
+<button onclick="document.location='#contact'">Hire Me</button>
+</section>
+
+<section id="about" class="section">
+<h2>About Me</h2>
+<p>
+I am a passionate mobile application developer specializing in Flutter with over 5 years of experience. 
+I have developed many applications including eCommerce apps, dating platforms, social media apps, and even 2D games.
+I focus on creating high-performance, beautiful, and scalable mobile applications.
+</p>
+</section>
+
+<section id="skills" class="section">
+<h2>Skills</h2>
+<ul>
+<li>Flutter</li>
+<li>Dart</li>
+<li>Firebase</li>
+<li>REST APIs</li>
+<li>App UI/UX Development</li>
+<li>Google Play Store Deployment</li>
+</ul>
+</section>
+
+<section id="projects" class="section">
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>E-Commerce App</h3>
+<p>Full shopping app with cart, payment, and order tracking.</p>
+</div>
+
+<div class="card">
+<h3>Dating App</h3>
+<p>Real-time chat, matching system, and profile discovery.</p>
+</div>
+
+<div class="card">
+<h3>Social Media App</h3>
+<p>Posts, likes, comments, user profiles, and media sharing.</p>
+</div>
+
+<div class="card">
+<h3>2D Game</h3>
+<p>Interactive mobile 2D game built with Flutter.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact</h2>
+<p>Email: your-email@gmail.com</p>
+<p>GitHub: github.com/yourusername</p>
+</section>
+
+<footer>
+<p>© 2026 Nishant Darji | Flutter Developer</p>
+</footer>
+
 </body>
 </html>
